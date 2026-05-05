@@ -1,0 +1,69 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>less4</title>
+
+<style>
+/* Задание 1 */
+ul li {
+    list-style-type: upper-roman;
+    list-style-image: url("one.png"); /* картинка должна лежать рядом */
+    padding-left: 10px;
+}
+
+/* Задание 2 */
+#ls {
+    margin-top: 20px;
+}
+
+#list1 {
+    color: green;
+}
+
+#list2 {
+    width: 250px;
+    background-color: #ffccff;
+    list-style-position: inside; /* используется последнее значение */
+}
+</style>
+
+</head>
+
+<body>
+
+<p>Первый список:</p>
+
+<ol>
+    <li>Пункт</li>
+    <li>Еще один пункт</li>
+    <li>Предпоследний пункт</li>
+    <li>
+        Вложенный список
+        <ul>
+            <li>Пункт</li>
+            <li>Еще один пункт</li>
+            <li>Последний пункт</li>
+        </ul>
+    </li>
+</ol>
+
+<!-- Задание 2 -->
+<div id="ls">
+
+    <ul id="list1">
+        <li>Первый пункт первого списка</li>
+        <li>Второй пункт первого списка</li>
+        <li>Третий пункт первого списка</li>
+    </ul>
+
+    <ul id="list2">
+        <li>Первый пункт второго списка</li>
+        <li>Второй пункт второго списка</li>
+        <li>Третий пункт второго списка</li>
+    </ul>
+
+</div>
+
+</body>
+</html>
